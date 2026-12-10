@@ -1,0 +1,25 @@
+# Automatically generated for TrickViewer by VS Code
+
+# Virtual environment
+.venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build and distribution
+build/
+dist/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+
+# Runtime files
+*.log
+UserSettings.json
